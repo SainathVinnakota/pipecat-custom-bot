@@ -4,8 +4,25 @@ version = "0.1.0"
 description = "Quickstart example for building voice AI bots with Pipecat"
 requires-python = ">=3.10"
 dependencies = [
-    "pipecat-ai[webrtc,daily,silero,deepgram,openai,cartesia,local-smart-turn-v3,runner]",
-    "pipecat-ai-cli"
+    # Base pipecat-ai with all extras except daily (daily-python doesn't support Windows)
+    "pipecat-ai[webrtc,silero,deepgram,openai,cartesia,local-smart-turn-v3,runner]",
+    "pipecat-ai-cli",
+    # Add daily-python only on non-Windows platforms (has no Windows wheel for v0.22.0)
+    # Note: This enables Daily transport support on Linux/macOS; Windows users can develop
+    # without Daily support or use Docker (which will have Daily support)
+    "daily-python>=0.22.0; sys_platform != 'win32'",
+    # HTTP client for API calls (OpenWeatherMap, etc.)
+    "httpx>=0.24.0",
+    # Pipecat Flows framework for structured conversations
+    "pipecat-ai-flows",
+    # PostgreSQL and pgvector for RAG
+    "psycopg[binary]>=3.1.0",
+    "psycopg-pool>=3.2.0",
+    "pgvector>=0.3.0",
+    # Agno framework for RAG with built-in retriever
+    "agno>=0.2.0",
+    # SQLAlchemy required by Agno's PgVector
+    "sqlalchemy>=2.0.0",
 ]
 
 [dependency-groups]

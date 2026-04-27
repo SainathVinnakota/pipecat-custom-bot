@@ -1,0 +1,64 @@
+Insurance Claims Processing Knowledge Base
+
+CLAIM FILING REQUIREMENTS
+- Claims must be filed within 30 days of the accident or incident
+- A valid policy number is required to file a claim
+- All claims require verification of policyholder identity (name and phone number)
+- Vehicle registration information must be verified before claim submission
+- Accident details including date, location, and description are recommended but optional
+
+POLICY VERIFICATION
+- Policy status must be "Active" to file a claim
+- Expired policies cannot be used for new claims
+- Policy verification requires matching name and phone number with policy records
+- Policy types include: Comprehensive Auto, Third Party Liability, and Basic Coverage
+
+VEHICLE INFORMATION
+- Vehicle information is automatically retrieved based on policy ID
+- Vehicle details include: registration number, make, model, year, color, engine number, and chassis number
+- Customers must confirm vehicle details match their records before claim processing
+- Vehicle verification is mandatory before claim submission
+
+INSURANCE COVERAGE
+- Coverage amounts vary by policy type and individual policy terms
+- Deductibles apply to most claims and vary by policy
+- Coverage types include: Collision, Comprehensive, Liability, and Theft protection
+- Each policy has a claim limit (maximum number of claims allowed per period)
+- Remaining claims are calculated as: claim limit minus claims used
+
+CLAIM SUBMISSION PROCESS
+- Claims can only be submitted after all verifications are complete
+- Required verifications: policyholder identity, policy status, vehicle information, and insurance coverage review
+- Once submitted, a unique claim ID is generated (format: CLM-POLICYID-NUMBER)
+- Claim status will be "Submitted" immediately after filing
+- A representative will contact the policyholder within 24 hours of claim submission
+
+CLAIM LIMITS
+- Policies have a maximum number of claims allowed per period
+- If claim limit is reached, no new claims can be submitted until the limit resets
+- The system tracks how many claims have been used and how many remain
+- Claim limits vary by policy type and individual policy terms
+
+DOCUMENTATION
+- Accident date is optional but recommended for faster processing
+- Accident location helps with claim assessment and verification
+- Detailed accident description helps with claim evaluation
+- While not mandatory, providing detailed information speeds up claim processing
+
+CLAIM TRACKING
+- Each submitted claim receives a unique claim ID
+- Claim IDs follow the format: CLM-[POLICY_ID_PART]-[SEQUENTIAL_NUMBER]
+- Policyholders can use claim IDs to track their claim status
+- Claims are processed in the order they are received
+
+CONTACT AND SUPPORT
+- Policyholders are contacted within 24 hours of claim submission
+- For urgent matters outside business hours, emergency contact information should be provided during claim filing
+- All claim-related communications reference the claim ID
+
+COMMON QUESTIONS
+- What if my policy has expired? Expired policies cannot be used for new claims. You must renew your policy first.
+- Can I file multiple claims? Yes, as long as you haven't reached your policy's claim limit.
+- How long does claim processing take? Initial contact happens within 24 hours. Full processing time varies based on claim complexity.
+- What if I don't know my vehicle registration number? The system automatically retrieves vehicle information from your policy records.
+- Is accident location mandatory? No, but it helps with faster claim processing and verification.
